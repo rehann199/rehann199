@@ -26,8 +26,10 @@ I build software across the full product lifecycle: architecture and UI, develop
 - **AI-powered applications**: retrieval-augmented assistants, NLP pipelines and ML-based estimation
 - **Custom business software**: ledgers, dashboards and operations tools
 - **Backends and APIs** on FastAPI, Express, Django, Cloudflare Workers and Firebase
+- **App growth**: store-listing optimisation (ASO), localisation and launch campaigns, run regularly on our own apps
+- **Product sales**: our own apps and games are available to buy or license (see [Products for Sale](#products-for-sale))
 
-Every project below links to a repository with a README, screenshots and architecture notes.
+Every project below that has a showcase repository links to it, with a README, screenshots and architecture notes.
 
 ## What I Build
 
@@ -38,6 +40,8 @@ Every project below links to a repository with a README, screenshots and archite
 | **AI & Data** | LLM-assisted learning tools, retrieval-augmented assistants, OCR and NLP classification, analytics and data-visualisation dashboards |
 | **Business Software** | Accounting and ledger systems, ticketing and booking platforms, fleet and delivery dashboards, Excel-to-database migrations |
 | **MVP & Product Engineering** | Prototypes through to store-published products, Firebase / Supabase / Cloudflare integration, authentication, subscriptions |
+| **App Marketing** | App Store Optimisation (ASO), localisation, launch and update campaigns, paid-install campaigns, attribution and reporting, practised on our own published apps |
+| **Product Sales** | Our own apps and games, including ones with 10K to 50K+ downloads, are available to acquire or license |
 
 ---
 
@@ -91,26 +95,95 @@ A learning management system where instructors and students get AI tools grounde
 | **Fleet-Track** | Courier and fleet dashboard concept: map, deliveries, vehicles, drivers and analytics in one interface. | JavaScript · Leaflet · Chart.js · Express · Socket.IO | [Source](https://github.com/rehann199/fleet-track) |
 | **Edul-Insights** | Academic analytics dashboard surfacing at-risk students, performance trends and suggested interventions. | Python · Dash · Plotly · pandas · scikit-learn | [Source](https://github.com/rehann199/edul-insights) |
 | **Mood Screen** | Ambient video app that turns a phone or Android TV into a calm display, with weather-matched scenes, clock overlay and dimming. | Flutter · Riverpod · Kotlin · Android TV & phone | [Source](https://github.com/rehann199/mood-screen) |
+| **Vizboard** | Interactive dashboard showcasing 15 chart types on synthetic data with a dark theme | Python · Streamlit · Plotly · Folium · WordCloud | [Source](https://github.com/rehann199/modern-dashboard) |
+| **AI Metrics Visualizer** | Streamlit dashboard showcasing AI model metrics with animated counters, dual-axis trends and model comparison. | Python · Streamlit · Plotly · Pandas · NumPy | [Source](https://github.com/rehann199/ai-metrics-visualizer) |
+| **AI Voice Assistant** | Local clinic dashboard where staff query patients and appointments with typed or voice commands. | Python · FastAPI · SQLite · NLTK · Bootstrap 5 | [Source](https://github.com/rehann199/ai-voice-assistant) |
+| **ChatbotX** | Prototype education-support assistant: responsive landing page and real-time chat UI with quick replies. | React · TypeScript · Material UI · Redux Toolkit · Socket.IO | [Source](https://github.com/rehann199/chatbotx) |
+| **Future Watch** | Company website of a small app studio: 16-app catalogue, per-app privacy policies and a private admin area | React 18 · TypeScript · Vite · Tailwind CSS · Netlify Edge Functions | [Live site](https://futurewatch.co) · [Source](https://github.com/rehann199/future-watch) |
+| **FW Global** | Company website and private operations console for FW Global LLC, driven by a live product registry | React 18 · TypeScript · Vite · Tailwind CSS · shadcn/ui | [Live site](https://fwglobal.co) · [Source](https://github.com/rehann199/fw-global) |
 
 [**View all projects →**](https://github.com/rehann199?tab=repositories) · [**Full portfolio →**](https://rehan-illahi.vercel.app/)
 
 ---
 
-## Published Products
+## Products for Sale
 
-A selection of apps with public Google Play listings (the full catalogue is on the [portfolio](https://rehan-illahi.vercel.app/)):
+**Our products are for sale.** As well as building for clients, Future Watch also deals in product sales: every app and game in the [catalogue below](#product-catalogue) (36 in all) can be **acquired outright or licensed for your own business**. Client work and portfolio demo builds are not part of the sale.
+
+The apps with the most reach (Google Play downloads, as shown on each listing):
+
+| App | What it is | Platform | Downloads | Links |
+|---|---|---|---|---|
+| **Animal Ringtones** | Animal and bird sound library and ringtone app with offline downloads, recordings and community feed. | Android · iOS | **50K+** | [Google Play](https://play.google.com/store/apps/details?id=com.animalringtones.sounds.ringtone) · [App Store](https://apps.apple.com/us/app/animal-ringtone-sounds-tones/id6786746363) · [Source](https://github.com/rehann199/animal-ringtone) |
+| **2D Turbo Racing** | Top-down 2D arcade racing game for Android, iOS and Android TV with garage, store and cloud-synced progress. | Android · iOS · Android TV | **10K+** | [Google Play](https://play.google.com/store/apps/details?id=co.futurewatch.turborg2d.racing) · [App Store](https://apps.apple.com/pk/app/turbo-racing-arcade-car-game/id6764758733) · [Source](https://github.com/rehann199/2d-turbo-racing) |
+| **Speaker Cleaner** | Android utility that plays synthesized tone sequences through the loudspeaker, plus a speaker test. | Android | **10K+** | [Google Play](https://play.google.com/store/apps/details?id=co.fwglobal.speakercleaner) · [Source](https://github.com/rehann199/speaker-cleaner) |
+| **Volume Booster** | Android and iOS audio-tuning app with boost dial, 10-band equalizer, 20 presets and a built-in music player. | Android · iOS | **10K+** | [Google Play](https://play.google.com/store/apps/details?id=com.volume.soundbooster) · [App Store](https://apps.apple.com/us/app/volume-booster-sound-equalizer/id6786739677) · [Source](https://github.com/rehann199/volume-booster) |
+| **Resetta** | Illustrated burnout self-tracker: 12-question baseline, 3 daily questions, smoothed score and Recovery Mode. | Android · iOS | **5K+** | [Google Play](https://play.google.com/store/apps/details?id=com.futurewatch.resetta) · [App Store](https://apps.apple.com/pk/app/resetta/id6785867348) · [Source](https://github.com/rehann199/resetta) |
+| **Tranquil** | Ambient video-and-sound app on five platforms (Mobile, Android TV, Fire TV, Apple TV) from three codebases. | Android · iOS · Android TV · Fire TV · Apple TV | **5K+** | [Google Play](https://play.google.com/store/apps/details?id=com.tranquil.androidtv) · [App Store](https://apps.apple.com/pk/app/tranquil-sleep-relax/id6772150691) · [Source](https://github.com/rehann199/tranquil) |
+
+**Interested?** [Contact us about buying](https://futurewatch.co/contact?type=product) or email [rehan@futurewatch.co](mailto:rehan@futurewatch.co) and say which product and whether you want to buy or license it.
+
+---
+
+## Product Catalogue
+
+Every product below is a Future Watch product and is **available to buy or license**. Store links are the ones published on [futurewatch.co](https://futurewatch.co). Download counts are Google Play's, shown for apps with 5K+ downloads.
+
+### On the stores (27)
+
+| App | What it is | Platform | Downloads | Links |
+|---|---|---|---|---|
+| **Animal Ringtones** | Animal and bird sound library and ringtone app with offline downloads, recordings and community feed. | Android · iOS | 50K+ | [Google Play](https://play.google.com/store/apps/details?id=com.animalringtones.sounds.ringtone) · [App Store](https://apps.apple.com/us/app/animal-ringtone-sounds-tones/id6786746363) · [Source](https://github.com/rehann199/animal-ringtone) |
+| **2D Turbo Racing** | Top-down 2D arcade racing game for Android, iOS and Android TV with garage, store and cloud-synced progress. | Android · iOS · Android TV | 10K+ | [Google Play](https://play.google.com/store/apps/details?id=co.futurewatch.turborg2d.racing) · [App Store](https://apps.apple.com/pk/app/turbo-racing-arcade-car-game/id6764758733) · [Source](https://github.com/rehann199/2d-turbo-racing) |
+| **Speaker Cleaner** | Android utility that plays synthesized tone sequences through the loudspeaker, plus a speaker test. | Android | 10K+ | [Google Play](https://play.google.com/store/apps/details?id=co.fwglobal.speakercleaner) · [Source](https://github.com/rehann199/speaker-cleaner) |
+| **Volume Booster** | Android and iOS audio-tuning app with boost dial, 10-band equalizer, 20 presets and a built-in music player. | Android · iOS | 10K+ | [Google Play](https://play.google.com/store/apps/details?id=com.volume.soundbooster) · [App Store](https://apps.apple.com/us/app/volume-booster-sound-equalizer/id6786739677) · [Source](https://github.com/rehann199/volume-booster) |
+| **Resetta** | Illustrated burnout self-tracker: 12-question baseline, 3 daily questions, smoothed score and Recovery Mode. | Android · iOS | 5K+ | [Google Play](https://play.google.com/store/apps/details?id=com.futurewatch.resetta) · [App Store](https://apps.apple.com/pk/app/resetta/id6785867348) · [Source](https://github.com/rehann199/resetta) |
+| **Tranquil** | Ambient video-and-sound app on five platforms (Mobile, Android TV, Fire TV, Apple TV) from three codebases. | Android · iOS · Android TV · Fire TV · Apple TV | 5K+ | [Google Play](https://play.google.com/store/apps/details?id=com.tranquil.androidtv) · [App Store](https://apps.apple.com/pk/app/tranquil-sleep-relax/id6772150691) · [Source](https://github.com/rehann199/tranquil) |
+| **Directions** | Solve arrow puzzles, escape tricky paths, and master challenging direction games | Android · iOS | — | [Google Play](https://play.google.com/store/apps/details?id=com.futurewatch.arrow_escape) |
+| **DocReader Pro** | Mobile document reader, scanner and PDF toolbox with on-device OCR, merge, split, compress and convert. | Android · iOS | — | [Google Play](https://play.google.com/store/apps/details?id=com.docreader.pro) · [App Store](https://apps.apple.com/us/app/docreader-pro-pdf-doc-view/id6786748623) · [Source](https://github.com/rehann199/doc-reader) |
+| **Fluentta AI** | English-learning Flutter app: bundled CEFR lessons and roleplay plus AI chat and pronunciation checks | Android · iOS | — | [Google Play](https://play.google.com/store/apps/details?id=co.fwglobal.fluenta) · [Source](https://github.com/rehann199/fluentta-ai) |
+| **Footprint** | Know your carbon footprint in 60 seconds, then track it and cut it. | Android · iOS | — | [Google Play](https://play.google.com/store/apps/details?id=co.fwglobal.carbonfootprint) |
+| **Hangman TV** | Word-guessing game with a touch Mobile app and a remote-driven Android TV app sharing one design | Android · Android TV | — | [Google Play](https://play.google.com/store/apps/details?id=com.futurewatch.hangman) · [Source](https://github.com/rehann199/hangman) |
+| **Heads Up To Go** | Remote-controlled charades party game for Android TV with timed turns and D-pad scoring | Android TV | — | [Google Play](https://play.google.com/store/apps/details?id=com.futurewatch.headsuptogo) · [Source](https://github.com/rehann199/heads-up-to-go) |
+| **Hearthboard** | A split-flap social board for very short messages, in the feed and on your home screen. | Android · iOS (same codebase) · Android TV (unreleased) | — | [Google Play](https://play.google.com/store/apps/details?id=com.hearthboard.hearthboard) · [Source](https://github.com/rehann199/hearthboard) |
+| **Kalendra AI** | A calendar assistant that unifies Google and Outlook calendars and proposes changes you confirm. | Android · iOS | — | [Google Play](https://play.google.com/store/apps/details?id=com.calendai.calendai) · [App Store](https://apps.apple.com/pk/app/kalendra-ai-calendar-assistant/id6754331667) · [Source](https://github.com/rehann199/kalendra-ai) |
+| **LedgerWise** | Minimal expense tracker: quick entry, monthly goal, analytics, CSV/PDF export, optional cloud sync | Android · iOS | — | [Google Play](https://play.google.com/store/apps/details?id=com.ledgerwise.app) · [App Store](https://apps.apple.com/pk/app/ledger-wise/id6756644842) · [Source](https://github.com/rehann199/ledgerwise) |
+| **Loan EMI** | Android loan calculator and tracker with amortization, prepayment, comparison tools and 15 languages | Android | — | [Google Play](https://play.google.com/store/apps/details?id=co.futurewatch.emicalculator) · [Source](https://github.com/rehann199/loan-emi) |
+| **Minesweeper** | Classic Minesweeper across four platforms: Flutter mobile, Android TV, and native SwiftUI Apple TV | Android · iOS · Android TV · Apple TV | — | [App Store](https://apps.apple.com/pk/app/minesweeper-puzzle-game/id6766427737) · [Source](https://github.com/rehann199/minesweeper) |
+| **Pulse** | Local-first Flutter app for daily work-stress self-reflection with a smoothed score and drivers | Android · iOS | — | [Google Play](https://play.google.com/store/apps/details?id=app.pulse.daily) · [App Store](https://apps.apple.com/pk/app/pulse-burnout-stress-check/id6770918012) · [Source](https://github.com/rehann199/pulse-burnout) |
+| **PulseBP** | Local-first Android log for blood pressure and wellness metrics with trends, reminders and PDF/CSV reports | Android | — | [Google Play](https://play.google.com/store/apps/details?id=co.futurewatch.pulsebp) · [Source](https://github.com/rehann199/pulsebp) |
+| **QuietFan** | Android fan and appliance sound player: 31 looping sounds, sleep timer with fade-out, offline cache | Android | — | [Google Play](https://play.google.com/store/apps/details?id=co.fwglobal.fansounds) · [Source](https://github.com/rehann199/quietfan) |
+| **SecureLock** | Lock apps with pattern, PIN or fingerprint. Hide photos & videos in a vault. | Android · iOS | — | [Google Play](https://play.google.com/store/apps/details?id=co.fwglobal.applocker) |
+| **Sleep Sounds** | Android ambient-audio player: 24 looping sounds in six categories with sleep timer and offline cache. | Android | — | [Google Play](https://play.google.com/store/apps/details?id=co.fwglobal.sleepsounds) · [Source](https://github.com/rehann199/sleep-sounds) |
+| **Slim Track** | Local-first weight and BMI tracker built around unit-consistent, unrounded calculations. | Android · iOS | — | [Google Play](https://play.google.com/store/apps/details?id=com.futurewatch.slimtrack) · [App Store](https://apps.apple.com/pk/app/slim-track-weight-loss-bmi/id6781175781) · [Source](https://github.com/rehann199/slim-track) |
+| **Smart Transfer** | Android phone-to-phone file transfer over local Wi-Fi with QR/code pairing and a Phone Clone mode. | Android | — | [Google Play](https://play.google.com/store/apps/details?id=com.futurewatch.smarttransfer) · [Source](https://github.com/rehann199/smart-transfer) |
+| **World of Words** | Find hidden words, solve puzzles and enjoy relaxing word search games. | Android · iOS | — | [Google Play](https://play.google.com/store/apps/details?id=com.futurewatch.wordverse) |
+| **Would You Rather TV** | Pass-the-remote Android TV party game: players vote on two-option questions and the majority scores. | Android TV | — | [Google Play](https://play.google.com/store/apps/details?id=com.wouldyourather.would_you_rather_tv) · [Source](https://github.com/rehann199/would-you-rather) |
+| **Yogalates** | Yogalates brings together Pilates, yoga and Yogalates in one simple app. | Android · iOS | — | [Google Play](https://play.google.com/store/apps/details?id=com.yoglates.yogalates_female_workout) |
+
+### Live websites (1)
 
 | App | What it is | Platform | Links |
 |---|---|---|---|
-| **Kalendra** | AI calendar assistant | Android · iOS code base | [Play Store](https://play.google.com/store/apps/details?id=com.calendai.calendai) · [Source](https://github.com/rehann199/kalendra-ai) |
-| **Hearthboard** | Split-flap social board with home-screen widgets | Android | [Play Store](https://play.google.com/store/apps/details?id=com.hearthboard.hearthboard) · [Source](https://github.com/rehann199/hearthboard) |
-| **Smart Transfer** | Phone-to-phone file mover over local Wi-Fi | Android | [Play Store](https://play.google.com/store/apps/details?id=com.futurewatch.smarttransfer) · [Source](https://github.com/rehann199/smart-transfer) |
-| **Tranquil** | Ambient video and sound app, five platform builds from three codebases | Mobile · Android TV | [Play Store](https://play.google.com/store/apps/details?id=com.tranquil.androidtv) · [Source](https://github.com/rehann199/tranquil) |
-| **2D Turbo Racing** | Top-down racing game with cloud-synced progress | Mobile · Android TV | [Play Store](https://play.google.com/store/apps/details?id=co.futurewatch.turborg2d.racing) · [Source](https://github.com/rehann199/2d-turbo-racing) |
-| **Doc Reader** (DocReader Pro) | Document reader, scanner with on-device OCR and PDF toolbox | Android | [Play Store](https://play.google.com/store/apps/details?id=com.docreader.pro) · [Source](https://github.com/rehann199/doc-reader) |
-| **Ledgerwise** | Local-first expense tracker with analytics and export | Android | [Play Store](https://play.google.com/store/apps/details?id=com.ledgerwise.app) · [Source](https://github.com/rehann199/ledgerwise) |
-| **PulseBP** | Local-first blood-pressure logging with trends and reports | Android | [Play Store](https://play.google.com/store/apps/details?id=co.futurewatch.pulsebp) · [Source](https://github.com/rehann199/pulsebp) |
-| **Loan EMI** | Loan calculator with amortisation schedule and 15 interface languages | Android | [Play Store](https://play.google.com/store/apps/details?id=co.futurewatch.emicalculator) · [Source](https://github.com/rehann199/loan-emi) |
+| **Kalendra Website** | The public site and early-access waitlist for Kalendra, built with hand-made motion. | Desktop web · Mobile web | [Live site](https://getkalendra.com/) · [Source](https://github.com/rehann199/kalendra-website) |
+
+### Coming soon (4)
+
+| App | What it is | Platform | Links |
+|---|---|---|---|
+| **Air Art** | Edit photos and create beautiful pictures with an easy photo editor | Android · iOS | — |
+| **Bruh Box** | Fart, burp, scream & siren prank sounds. Record your own and share to chats. | Android | — |
+| **Draw Music** | Draw any line or shape and hear it play as music. Save, edit and export songs. | Android · iOS | — |
+| **Smart Stud Finder & Detector** | Find metal objects with a smart stud finder, wall scanner and metal detector | Android | — |
+
+### Not yet released (4)
+
+| App | What it is | Platform | Links |
+|---|---|---|---|
+| **2D Mario** | Pirate-themed 2D platformer for desktop with world map, three levels, coins, stomping and menus. | Desktop | [Source](https://github.com/rehann199/2d-mario) |
+| **Mood Screen** | Ambient looping-video app turning a phone or Android TV into a calm weather-matched display | Android TV · Android | [Source](https://github.com/rehann199/mood-screen) |
+| **Truth or Lie TV** | Android TV party game: vote Truth or Lie on statements with the remote D-pad before a timer runs out. | Android TV | [Source](https://github.com/rehann199/truth-or-lie) |
+| **World Clock TV** | Android TV world clock: remote-driven grid of live city clocks with a ~48,000-place searchable database. | Android TV | [Source](https://github.com/rehann199/world-clock) |
 
 ---
 
@@ -169,6 +242,8 @@ Project types my portfolio supports:
 - AI-assisted features such as retrieval-augmented assistants and document processing
 - Business and accounting software, including migration from spreadsheets
 - Enhancing or extending an existing app, plus Firebase, Supabase, Stripe and API integrations
+- App marketing: store-listing optimisation (ASO), localisation and launch or paid-install campaigns
+- **Buying one of our products**: every app and game in the [catalogue](#product-catalogue) is for sale or licence
 
 <div align="center">
 
