@@ -155,15 +155,15 @@ A learning management system where instructors and students get AI tools grounde
 
 | Project | What it does | Stack | Links |
 |---|---|---|---|
-| **Inside the Boathouse** | Recovery, Firebase backend integration and data preservation for an existing rowing performance web app. | React · Firebase | [Client's platform](https://insidetheboathouse.com) · [Case study](https://github.com/rehann199/inside-the-boathouse) |
-| **Lumen Touch (Android app)** | Unlock effects for Android. | React · Capacitor · Java | [Google Play](https://play.google.com/store/apps/details?id=com.lumentouch.app) · [Case study](https://github.com/rehann199/lumen-touch) |
-| **Lumen Touch website** | Product website with effect preview, legal pages and contact form. | TanStack Start · Supabase | [Live site](https://lumentouch.app) · [Case study](https://github.com/rehann199/lumen-touch-website) |
-| **VAULT** | Design implementation and later features on an existing challenge web app. | React · TanStack · Supabase | [Live app](https://app.vaultchallenges.com) · [Case study](https://github.com/rehann199/vault-challenges) |
-| **VAULT website imagery** | New high-resolution app screenshots prepared for the client's marketing site. | Product imagery | [Client's site](https://vaultchallenges.com) · [Case study](https://github.com/rehann199/vault-website) |
+| **Inside the Boathouse** | A rowing performance web app we created for athlete testing, squad standards and development reviews. | React · Firebase | [Visit the platform](https://insidetheboathouse.com) · [Case study](https://github.com/rehann199/inside-the-boathouse) |
+| **Lumen Touch (Android app)** | We created this Android app that plays an animated effect when the phone is unlocked. | React · Capacitor · Java | [Google Play](https://play.google.com/store/apps/details?id=com.lumentouch.app) · [Case study](https://github.com/rehann199/lumen-touch) |
+| **Lumen Touch website** | The product website we created for Lumen Touch, with effect preview, legal pages and contact form. | TanStack Start · Supabase | [Live site](https://lumentouch.app) · [Case study](https://github.com/rehann199/lumen-touch-website) |
+| **VAULT app** | A web app we created where sponsors fund challenges that people enter with a photo or video. | React · TanStack · Supabase | [Open the app](https://app.vaultchallenges.com) · [Case study](https://github.com/rehann199/vault-challenges) |
+| **VAULT website** | The marketing website we created for VAULT, with separate pages for sponsors and creators. | Web | [Visit the website](https://vaultchallenges.com) · [Case study](https://github.com/rehann199/vault-website) |
 | **Vango** | Van transport booking and live tracking app. | Flutter · Firebase | [Live web app](https://vango-7a661.web.app/app/) · [Case study](https://github.com/rehann199/vango) |
 | **Vango website** | Landing site that introduces Vango and opens the web app. | React · Vite | [Live site](https://vango-7a661.web.app) · [Case study](https://github.com/rehann199/vango-website) |
-| **MediReport** | In-house demonstration of digital medical report delivery, using fictional data. | React · Hono · Cloudflare · Supabase | [Case study](https://github.com/rehann199/medireport) |
-| **AcctVinza** | Product audit and improvement plan for a client's existing marketplace. | Product audit | [Client's site](https://acctvinza.com) · [Case study](https://github.com/rehann199/acctvinza-audit) |
+| **MediReport** | A platform we created for digital lab report delivery: a private link, a matching PDF and WhatsApp delivery. | React · Hono · Cloudflare · Supabase | [Case study](https://github.com/rehann199/medireport) |
+| **AcctVinza** | An escrow marketplace we created for buying and selling digital accounts. | Next.js · Express · PostgreSQL | [Visit the site](https://acctvinza.com) · [Case study](https://github.com/rehann199/acctvinza) |
 | **Kalendra Website** | The public site and waitlist for Kalendra, built with hand-made motion. | React · Vite · GSAP | [Live site](https://getkalendra.com/) · [Case study](https://github.com/rehann199/kalendra-website) |
 | **Al Noor** | Construction ledger ERP replacing an Excel workbook. | React · Cloudflare Workers · D1 | [Live app](https://app-eight-brown-88.vercel.app/login) · [Case study](https://github.com/rehann199/al-noor) |
 | **HIK Textiles** | Company website for a yarn manufacturer. | React · Tailwind CSS · EmailJS | [Live site](https://hiktextiles.com/) · [Case study](https://github.com/rehann199/hik-textiles) |
